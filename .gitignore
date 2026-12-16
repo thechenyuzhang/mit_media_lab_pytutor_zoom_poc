@@ -35,3 +35,6 @@ export.sh
 /export
 
 src/config/dev.ts
+
+# Local development files
+*.tsbuildinfo

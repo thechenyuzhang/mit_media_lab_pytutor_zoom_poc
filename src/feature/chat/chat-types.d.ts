@@ -26,7 +26,7 @@ export interface FileInfo {
 export interface ChatRecord {
   message?: string | string[];
   id?: string;
-  file: ?FileInfo;
+  file?: FileInfo | null;
   sender: {
     name: string;
     userId: number;
